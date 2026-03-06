@@ -1,0 +1,2 @@
+# yolov11_ocsort_distance_tensorrt
+使用YOLOv11和OCSORT对交通目标进行跟踪和测距
